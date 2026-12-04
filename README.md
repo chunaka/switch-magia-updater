@@ -1,5 +1,10 @@
 # Magia Updater
 
+![Python](https://img.shields.io/badge/Python-%E2%89%A53.12-3776AB?logo=python&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-exe-0078D6?logo=windows&logoColor=white)
+![interfaz](https://img.shields.io/badge/interfaz-CLI%20+%20GUI-6f42c1)
+![CI](https://github.com/chunaka/switch-magia-updater/actions/workflows/ci.yml/badge.svg)
+
 Actualizador seguro de CFW para Nintendo Switch. Gestiona **Atmosphère**, **Hekate** y
 **sys-patch** sin tocar configuraciones, sysmodules ni payloads desconocidos.
 
